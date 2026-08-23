@@ -41,4 +41,4 @@ $(OBJ_DIR):
 	mkdir -p $@
 
 clean:
-	$(RM) -rv $(OBJ_DIR) 
+	$(RM) -rv $(OBJ_DIR) $(BIN)
